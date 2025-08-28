@@ -8,67 +8,96 @@
     tools:context=".MainActivity"
     android:background="#FAFAFA">
 
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nome"
+        android:textColor="#324BDD"
+        android:textSize="17dp"
+        app:layout_constraintBottom_toTopOf="@+id/editText"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="30dp"/>
+
     <EditText
         android:id="@+id/editText"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
         android:hint="ex:Maria Dos Santos"
-        android:paddingBottom="40dp"
-        android:text="Nome"
-        android:textColor="#D11456"
-        android:textColorHint="@color/black"
-        android:layout_marginStart="10dp"
-        android:layout_marginEnd="10dp"
-        tools:layout_editor_absoluteX="0dp"
-        tools:layout_editor_absoluteY="91dp" />
+        app:layout_constraintBottom_toTopOf="@+id/textView2"
+        tools:layout_editor_absoluteX="1dp"
+        android:layout_marginEnd="15dp"
+        android:layout_marginStart="15dp"/>
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CPF"
+        android:textColor="#324BDD"
+        android:textSize="17dp"
+        app:layout_constraintBottom_toTopOf="@+id/editText3"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="30dp"/>
 
     <EditText
         android:id="@+id/editText3"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="ex:123456789000"
-        android:paddingBottom="40dp"
-        android:text="CPF"
-        android:textColor="#D11456"
-        android:layout_marginStart="10dp"
-        android:layout_marginEnd="10dp"
         tools:layout_editor_absoluteX="16dp"
-        tools:layout_editor_absoluteY="177dp" />
+        tools:layout_editor_absoluteY="177dp"
+        android:layout_marginEnd="15dp"
+        android:layout_marginStart="15dp"/>
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Data de Nascimeto "
+        android:textColor="#324BDD"
+        android:textSize="17dp"
+        app:layout_constraintBottom_toTopOf="@+id/editText4"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="30dp"/>
 
     <EditText
         android:id="@+id/editText4"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="ex:00/00/0000"
-        android:paddingBottom="40dp"
-        android:text="Data de Nascimeto "
-        android:textColor="#D11456"
-        android:textColorHint="@color/black"
-        android:layout_marginStart="10dp"
-        android:layout_marginEnd="10dp"
-        tools:layout_editor_absoluteX="0dp"
-        tools:layout_editor_absoluteY="254dp" />
+        tools:layout_editor_absoluteX="14dp"
+        tools:layout_editor_absoluteY="270dp"
+        android:layout_marginEnd="15dp"
+        android:layout_marginStart="15dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nome da Mãe"
+        android:textColor="#324BDD"
+        android:textSize="17dp"
+        app:layout_constraintBottom_toTopOf="@+id/editText2"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="30dp"/>
 
     <EditText
         android:id="@+id/editText2"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="ex:Andreia Santos"
-        android:paddingBottom="40dp"
-        android:text="Nome da Mãe"
-        android:textColor="#D11456"
-        android:textColorHint="@color/black"
-        android:layout_marginStart="10dp"
-        android:layout_marginEnd="10dp"
-        tools:layout_editor_absoluteX="-16dp"
-        tools:layout_editor_absoluteY="346dp" />
+        tools:layout_editor_absoluteX="20dp"
+        tools:layout_editor_absoluteY="366dp"
+        android:layout_marginEnd="15dp"
+        android:layout_marginStart="15dp"/>
 
     <Button
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:backgroundTint="#FAFAFA"
         android:text="Continuar"
-        android:textColor="#D11456"
+        android:textColor="#FD9B0A"
         android:textSize="20dp"
         android:layout_marginStart="10dp"
         android:layout_marginEnd="10dp"
@@ -78,13 +107,14 @@
     <Button
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:backgroundTint="@color/black"
+        android:backgroundTint="#CBFF9800"
         android:text="Voltar"
-        android:textColor="#D11456"
+        android:textColor="#FFFFFF"
         android:textSize="20dp"
         android:layout_marginStart="10dp"
         android:layout_marginEnd="10dp"
         tools:layout_editor_absoluteX="0dp"
-        tools:layout_editor_absoluteY="560dp" />
+        tools:layout_editor_absoluteY="560dp"
+        app:cornerRadius= "5dp"/>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
